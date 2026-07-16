@@ -1,0 +1,1297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Air India: Book Domestic & International Flights</title>
+    <link rel="icon" href="../assets/app-icon.avif">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../styles/air.css">
+</head>
+<body>
+
+<div class="main-container">
+
+    <!-- ── NAVBAR ── -->
+    <nav class="navigation-bar bg-white navigation-border">
+        <div class="container-fluid px-5">
+            <div class="d-flex align-items-start justify-content-between">
+
+                <a href="http://127.0.0.1:5500/Pages/Air.html" class="nav-logo-link">
+                    <img src="../assets/AI_Logo_Red_New.svg" alt="Air India" id="logo">
+                </a>
+
+                <div class="d-flex flex-column align-items-end">
+
+                    <div class="d-flex align-items-center gap-3 py-3 w-100 justify-content-end">
+                        <a href="#" class="nav-util-link" id="tariff">
+                            <img src="../assets/tariff-icon-dark.svg" alt="Tariff" height="20">
+                            <span class="d-none d-md-inline">TARIFF</span>
+                        </a>
+                        <a href=" " class="nav-util-link d-none d-md-inline">
+                            <img src="../assets/aibiz-updated-logo.avif" width="95" height="20">
+                        </a>
+                        <a href="../pages/aibiz.html" class="d-md-none nav-util-link" id="aibiz">
+                            <img src="../assets/ai-biz-logo.avif" alt="AIBiz" height="20">
+                        </a>
+                        <div class="support-dropdown d-none d-md-flex">
+                            <a href="#" class="nav-util-link">
+                                <img src="../assets/support-icon-revamp.svg" alt="Support" height="20"> SUPPORT
+                            </a>
+                            <div class="support-menu">
+                                <a href="#" class="support-menu-item">CONTACT US</a>
+                                <a href="#" class="support-menu-item">FAQ</a>
+                            </div>
+                        </div>
+                        <a href="#" id="searchToggle" class="nav-util-link">
+                            <img src="../assets/search_dark.svg" alt="Search" height="20">
+                            <span class="d-none d-md-inline">SEARCH</span>
+                        </a>
+                        <a href="#" class="btn btn-outline-danger btn-sm nav-auth-btn px-3 d-none d-md-inline">SIGN UP</a>
+                        <a href="#" class="btn btn-sm nav-auth-btn px-3 text-white button-color d-none d-md-inline">SIGN IN</a>
+                        <a href="#" class="d-md-none nav-util-link">
+                            <img src="../assets/login_dark.svg" alt="Login" height="20">
+                        </a>
+                    </div>
+
+                    <div class="d-none d-md-flex align-items-center gap-4 py-2">
+
+                        <div class="mega-menu-wrapper">
+                            <a href="#" class="nav-main-link">BOOK &amp; MANAGE</a>
+                            <div class="mega-menu">
+                                <div class="container-fluid px-5 py-1">
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <h6 class="mega-heading">BOOK</h6>
+                                            <div class="row mt-3">
+                                                <div class="col-6 d-flex flex-column gap-3">
+                                                    <a href="#" class="mega-link">Search Flights</a>
+                                                    <a href="#" class="mega-link">SME &amp; Corporate Travel</a>
+                                                    <a href="#" class="mega-link">Group Booking</a>
+                                                    <a href="#" class="mega-link">Hotels</a>
+                                                    <a href="#" class="mega-link">Add-Ons</a>
+                                                    <a href="#" class="mega-link">Cars</a>
+                                                </div>
+                                                <div class="col-6 d-flex flex-column gap-3">
+                                                    <a href="#" class="mega-link">Exclusive Deals</a>
+                                                    <a href="#" class="mega-link">Gift Cards</a>
+                                                    <a href="#" class="mega-link">E-Store</a>
+                                                    <a href="#" class="mega-link">Cargo</a>
+                                                    <a href="#" class="mega-link">Flight Schedule</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col">
+                                            <h6 class="mega-heading">MANAGE</h6>
+                                            <div class="row mt-3">
+                                                <div class="col-6 d-flex flex-column gap-3">
+                                                    <a href="#" class="mega-link">Check In Online</a>
+                                                    <a href="#" class="mega-link">Manage Booking</a>
+                                                    <a href="#" class="mega-link">Seat Selection &amp; Upgrades</a>
+                                                    <a href="#" class="mega-link">Self-Service Re-accommodation</a>
+                                                    <a href="#" class="mega-link">Request Refund</a>
+                                                </div>
+                                                <div class="col-6 d-flex flex-column gap-3">
+                                                    <a href="#" class="mega-link">Flight Status</a>
+                                                    <a href="#" class="mega-link">Track Your Bags</a>
+                                                    <a href="#" class="mega-link">Fog Care</a>
+                                                    <a href="#" class="mega-link">Travel Certificate</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mega-menu-wrapper">
+                            <a href="#" class="nav-main-link">WHERE WE FLY</a>
+                            <div class="mega-menu second-menu">
+                                <div class="container-fluid px-5 py-1">
+                                    <div class="row align-items-start">
+                                        <div class="col-3">
+                                            <h6 class="mega-heading">WHERE WE FLY</h6>
+                                            <div class="d-flex flex-column gap-3 mt-3">
+                                                <a href="#" class="mega-link">Route Map</a>
+                                                <a href="#" class="mega-link">Nonstop International Flights</a>
+                                                <a href="#" class="mega-link">Alliances and Partnerships</a>
+                                                <a href="#" class="mega-link">Popular Flights</a>
+                                            </div>
+                                        </div>
+                                        <div class="col-9">
+                                            <div class="row g-5">
+                                                <div class="col-auto">
+                                                    <div class="fly-card fly-card-tall">
+                                                        <img src="../assets/new-york-city.avif" alt="New York">
+                                                    </div>
+                                                </div>
+                                                <div class="col-auto">
+                                                    <div class="fly-card fly-card-tall">
+                                                        <img src="../assets/delhi-to-london.avif" alt="London">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mega-menu-wrapper">
+                            <a href="#" class="nav-main-link">PREPARE TO TRAVEL</a>
+                            <div class="mega-menu">
+                                <div class="container-fluid px-5 py-1">
+                                    <div class="row align-items-start">
+                                        <div class="col-3">
+                                            <h6 class="mega-heading">PREPARE TO TRAVEL</h6>
+                                            <div class="d-flex flex-column gap-3 mt-3">
+                                                <a href="#" class="mega-link">Baggage Guidelines</a>
+                                                <a href="#" class="mega-link">Airport Information</a>
+                                                <a href="#" class="mega-link">Visas, Documents and Travel Tips</a>
+                                                <a href="#" class="mega-link">First-time Travellers and Children</a>
+                                                <a href="#" class="mega-link">Health and Medical Assistance</a>
+                                                <a href="#" class="mega-link">Travelling with Pets</a>
+                                            </div>
+                                        </div>
+                                        <div class="col-9">
+                                            <div class="row g-5">
+                                                <div class="col-4">
+                                                    <div class="fly-card">
+                                                        <img src="../assets/prepay-for-excess-baggage.avif" alt="Excess Baggage">
+                                                    </div>
+                                                </div>
+                                                <div class="col-4">
+                                                    <div class="fly-card">
+                                                        <img src="../assets/car-rental-header-tile.avif" alt="Car Rental">
+                                                    </div>
+                                                </div>
+                                                <div class="col-4">
+                                                    <div class="fly-card">
+                                                        <img src="../assets/visa-placard-update.avif" alt="Visa Service">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mega-menu-wrapper">
+                            <a href="#" class="nav-main-link">AIR INDIA EXPERIENCE</a>
+                            <div class="mega-menu second-menu">
+                                <div class="container-fluid px-5 py-1">
+                                    <div class="row align-items-start">
+                                        <div class="col-3">
+                                            <h6 class="mega-heading">AIR INDIA EXPERIENCE</h6>
+                                            <div class="d-flex flex-column gap-3 mt-3">
+                                                <a href="#" class="mega-link">At the Airport</a>
+                                                <a href="#" class="mega-link">In the Air</a>
+                                                <a href="#" class="mega-link">Transforming Experiences</a>
+                                                <a href="#" class="mega-link">The Air India Fleet</a>
+                                            </div>
+                                        </div>
+                                        <div class="col-9">
+                                            <div class="row g-5">
+                                                <div class="col-4">
+                                                    <div class="fly-card">
+                                                        <img src="../assets/pey-header.avif" alt="More Space">
+                                                    </div>
+                                                </div>
+                                                <div class="col-4">
+                                                    <div class="fly-card">
+                                                        <img src="../assets/Get-your-guide-tile-V2.avif" alt="Tours">
+                                                    </div>
+                                                </div>
+                                                <div class="col-4">
+                                                    <div class="fly-card">
+                                                        <img src="../assets/mega-menu-travelinsurance.avif" alt="Insurance">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mega-menu-wrapper">
+                            <a href="#" class="nav-main-link">MAHARAJA CLUB</a>
+                            <div class="mega-menu second-menu">
+                                <div class="container-fluid px-5 py-1">
+                                    <div class="row align-items-start">
+                                        <div class="col-6">
+                                            <h6 class="mega-heading">MAHARAJA CLUB</h6>
+                                            <div class="row mt-3">
+                                                <div class="col-6 d-flex flex-column gap-3">
+                                                    <a href="#" class="mega-link">About Maharaja Club</a>
+                                                    <a href="#" class="mega-link">Earn Points</a>
+                                                    <a href="#" class="mega-link">Redeem Points</a>
+                                                    <a href="#" class="mega-link">Our Partners</a>
+                                                    <a href="#" class="mega-link">Family Pool</a>
+                                                </div>
+                                                <div class="col-6 d-flex flex-column gap-3">
+                                                    <a href="#" class="mega-link">Maharaja Club Updates</a>
+                                                    <a href="#" class="mega-link">Special Offers</a>
+                                                    <a href="#" class="mega-link">Points Calculator</a>
+                                                    <a href="#" class="mega-link">FAQs</a>
+                                                    <a href="#" class="mega-link">Customer Support</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-6">
+                                            <div class="row g-5">
+                                                <div class="col-6">
+                                                    <div class="fly-card">
+                                                        <img src="../assets/earn-with-partners-megamenu.avif" alt="Our Partners">
+                                                    </div>
+                                                </div>
+                                                <div class="col-6">
+                                                    <div class="fly-card">
+                                                        <img src="../assets/megamenu-signup.avif" alt="Exclusive Benefits">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ── SEARCH ── -->
+    <div id="searchOverlay" class="search-overlay d-none"></div>
+    <div id="searchPanel" class="search-panel d-none">
+        <button class="search-panel-close" id="searchClose"><i class="bi bi-x"></i></button>
+        <h5 class="search-panel-heading">What are you looking for?</h5>
+        <div class="search-panel-input-wrap">
+            <input type="text" class="search-panel-input" placeholder="Search for flights, do web check-in, check flight status, etc." />
+            <i class="bi bi-search search-panel-icon"></i>
+        </div>
+    </div>
+
+    <!-- ── ADVISORIES ── -->
+    <div class="advisory-banner" id="ad">
+        <i class="bi bi-info-circle advisory-icon"></i>
+        <p class="advisory-text"><b>TRAVEL ADVISORY:</b> Select flights across our network may be impacted due to operational reasons. Customers are advised to check the latest flight updates and impacted routes here before travelling.</p>
+    </div>
+    <div class="advisory-banner second-advisory" id="ad">
+        <i class="bi bi-info-circle advisory-icon"></i>
+        <p class="advisory-text"><b>TRAVEL ADVISORY:</b> Travel to and from the Middle East may be affected due to airspace closures in the region. Before you travel, please check the latest updates here.</p>
+    </div>
+
+    <!-- ── BOOKING WIDGET ── -->
+    <div class="booking-widget">
+        <div class="booking-tabs">
+            <div class="booking-tabs-sub">
+                <button class="booking-tab active">SEARCH FLIGHTS</button>
+                <button class="booking-tab">MANAGE BOOKING</button>
+                <button class="booking-tab">CHECK-IN</button>
+                <button class="booking-tab">FLIGHT STATUS</button>
+                <button class="booking-tab">eZ Booking</button>
+                <button class="booking-tab ms-auto apaar-btn">APAAR-ID OFFER</button>
+            </div>
+        </div>
+        <div class="booking-body">
+
+            <div class="tab-content active" id="content-search">
+                <div class="d-flex align-items-center justify-content-between mb-3" id="close">
+                    <div class="d-flex align-items-center gap-3">
+                        <label class="trip-radio"><input type="radio" name="tripType" value="round"> Round Trip</label>
+                        <label class="trip-radio"><input type="radio" name="tripType" value="one" checked> One Way</label>
+                        <a href="#" class="multi-city-link">Multi City</a>
+                    </div>
+                    <div class="d-flex align-items-center gap-3">
+                        <span class="pay-by-label">Pay By</span>
+                        <div class="custom-select-wrap" style="position:relative;">
+                            <div id="payDropdownBtn" style="cursor:pointer; display:flex; align-items:center; gap:6px;">
+                                <span id="payDropdownLabel" style="font-size:0.82rem; font-weight:600; color:#222;">Cash</span>
+                                <i class="bi bi-chevron-down select-arrow" id="payChevron"></i>
+                            </div>
+                            <ul class="pay-dropdown-list" id="payDropdownList"></ul>
+                        </div>
+                        
+
+<div class="custom-select-wrap" style="position:relative;">
+
+  <!-- Trigger button -->
+  <div id="promoDropdownBtn" style="cursor:pointer; display:flex; align-items:center; gap:6px;">
+    <span id="promoDropdownLabel" class="booking-select" style="font-size:0.82rem; font-weight:600; color:#222;">Add Promo Code</span>
+    <i class="bi bi-chevron-down select-arrow" id="promoChevron" style="position:static; color:red;"></i>
+  </div>
+
+  <!-- ── PROMO PANEL ── -->
+  <div class="promo-panel d-none" id="promoPanel">
+
+    <!-- Header -->
+    <div class="promo-panel-header">
+      <span class="promo-panel-title">Add Promo Code</span>
+      <button class="promo-panel-close" id="promoPanelClose">
+        <i class="bi bi-x"></i>
+      </button>
+    </div>
+
+    <!-- Input row -->
+    <div class="promo-input-row">
+      <input type="text" class="promo-input" id="promoInput" placeholder="Enter Promo code">
+      <button class="promo-apply-btn" id="promoApplyBtn">Apply</button>
+    </div>
+
+    <!-- Promo cards list -->
+    <div class="promo-cards-list" id="promoCardsList">
+
+      <!-- Card 1 -->
+      <div class="promo-card">
+        <div class="promo-card-top">
+          <img src="../assets/AI_Logo_Red_New.svg" alt="Air India" class="promo-card-logo">
+          <div class="promo-card-info">
+            <p class="promo-card-title">Book now and save INR 2000* with ...</p>
+            <div class="promo-card-desc-row">
+              <span class="promo-card-desc">Save up to INR 1000 on domestic &amp; INR 200...</span>
+              <i class="bi bi-chevron-right promo-card-arrow"></i>
+            </div>
+            <span class="promo-card-expiry">Ends in 36 days</span>
+          </div>
+        </div>
+        <div class="promo-card-bottom">
+          <span class="promo-code-tag">UPIPROMO</span>
+          <button class="promo-use-btn" data-code="UPIPROMO">Use Coupon</button>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="promo-card">
+        <div class="promo-card-top">
+          <img src="../assets/AI_Logo_Red_New.svg" alt="Air India" class="promo-card-logo">
+          <div class="promo-card-info">
+            <p class="promo-card-title">Save Big on Your Flight with Net Ba...</p>
+            <div class="promo-card-desc-row">
+              <span class="promo-card-desc">Instant discount up to INR 2000 on your next...</span>
+              <i class="bi bi-chevron-right promo-card-arrow"></i>
+            </div>
+            <span class="promo-card-expiry">Ends in 38 days</span>
+          </div>
+        </div>
+        <div class="promo-card-bottom">
+          <span class="promo-code-tag">NBPROMO</span>
+          <button class="promo-use-btn" data-code="NBPROMO">Use Coupon</button>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="promo-card">
+        <div class="promo-card-top">
+          <div class="promo-card-icon-wrap">
+            <i class="bi bi-percent promo-card-icon"></i>
+          </div>
+          <div class="promo-card-info">
+            <p class="promo-card-title">Enjoy up to ₹3000* off with code FL...</p>
+            <div class="promo-card-desc-row">
+              <span class="promo-card-desc">Book using our app or website and get disco...</span>
+              <i class="bi bi-chevron-right promo-card-arrow"></i>
+            </div>
+            <span class="promo-card-expiry">Ends in 36 days</span>
+          </div>
+        </div>
+        <div class="promo-card-bottom">
+          <span class="promo-code-tag">FLYAI</span>
+          <button class="promo-use-btn" data-code="FLYAI">Use Coupon</button>
+        </div>
+      </div>
+
+    </div>
+    <!-- end promo-cards-list -->
+
+  </div>
+  <!-- ── END PROMO PANEL ── -->
+
+</div>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center gap-0 booking-fields-row">
+                    <div class="booking-field-group border-end" style="position:relative;">
+
+  <div class="from-to-wrapper">
+
+    <!-- FROM column -->
+    <div class="from-to-col">
+      <p class="field-big" id="fromDisplay" style="cursor:pointer;">FROM</p>
+      <p class="field-label">Origin</p>
+    </div>
+
+    <!-- Swap icon -->
+    <i class="bi bi-arrow-left-right field-swap" id="swapBtn"></i>
+
+    <!-- TO column -->
+    <div class="from-to-col">
+      <p class="field-big" id="toDisplay" style="cursor:pointer;">TO</p>
+      <p class="field-label">Destination</p>
+    </div>
+
+  </div>
+
+  <!-- FROM DROPDOWN -->
+  <div class="airport-panel d-none" id="fromPanel">
+    <div class="airport-search-row">
+      <i class="bi bi-search airport-search-icon"></i>
+      <input type="text" class="airport-search-input" id="fromSearch" placeholder="Search for a city or airport">
+    </div>
+    <ul class="airport-list" id="fromList"></ul>
+  </div>
+
+  <!-- TO DROPDOWN -->
+  <div class="airport-panel d-none" id="toPanel" style="left:220px;">
+    <div class="airport-search-row">
+      <i class="bi bi-search airport-search-icon"></i>
+      <input type="text" class="airport-search-input" id="toSearch" placeholder="Search for a city or airport">
+    </div>
+    <ul class="airport-list" id="toList"></ul>
+  </div>
+
+</div>
+                   
+
+<div class="booking-field-group border-end" style="position:relative;">
+  <p class="field-small-label">Depart</p>
+  <p class="field-value" id="departDateDisplay" style="cursor:pointer; min-width:110px;">Select Date</p>
+
+  <!-- ── DATE PICKER PANEL ── -->
+  <div class="date-picker-panel d-none" id="datePickerPanel">
+
+    <!-- Header -->
+    <div class="dp-header">
+      <span class="dp-title">Select Departure Date</span>
+      <div class="dp-header-right">
+        <button class="dp-reset-btn" id="dpReset">&#8635; Reset</button>
+        <label class="dp-oneway-check">
+          <input type="checkbox" id="dpOneWay"> One Way
+        </label>
+        <button class="dp-close-btn" id="dpClose">&#10005;</button>
+      </div>
+    </div>
+
+    <!-- Month nav + calendars -->
+    <div class="dp-body">
+      <button class="dp-nav-btn dp-prev" id="dpPrev">&#8249;</button>
+
+      <div class="dp-calendars">
+
+        <!-- Left month -->
+        <div class="dp-month" id="dpLeftMonth">
+          <p class="dp-month-name" id="dpLeftLabel"></p>
+          <div class="dp-weekdays">
+            <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
+            <span>Thu</span><span>Fri</span><span>Sat</span>
+          </div>
+          <div class="dp-days" id="dpLeftDays"></div>
+        </div>
+
+        <div class="dp-month-divider"></div>
+
+        <!-- Right month -->
+        <div class="dp-month" id="dpRightMonth">
+          <p class="dp-month-name" id="dpRightLabel"></p>
+          <div class="dp-weekdays">
+            <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
+            <span>Thu</span><span>Fri</span><span>Sat</span>
+          </div>
+          <div class="dp-days" id="dpRightDays"></div>
+        </div>
+
+      </div>
+
+      <button class="dp-nav-btn dp-next" id="dpNext">&#8250;</button>
+    </div>
+
+    <!-- Footer -->
+    <div class="dp-footer">
+      <div class="dp-return-info">
+        Return trip - the fare is for a round-trip covering
+        <button class="dp-counter-btn" id="dpMinus">&#8722;</button>
+        <span class="dp-counter-val" id="dpDaysVal">4</span>
+        <button class="dp-counter-btn" id="dpPlus">&#43;</button>
+        days
+      </div>
+      <div class="dp-footer-btns">
+        <button class="dp-cancel-btn" id="dpCancel">Cancel</button>
+        <button class="dp-confirm-btn" id="dpConfirm">Confirm</button>
+      </div>
+    </div>
+
+  </div>
+  <!-- ── END DATE PICKER PANEL ── -->
+
+</div>
+                    
+
+<div class="booking-field-group border-end" style="position:relative;">
+  <p class="field-small-label">Return</p>
+  <p class="field-value" id="returnDateDisplay" style="cursor:pointer; min-width:110px;">Select Date</p>
+
+  <!-- ── RETURN DATE PICKER PANEL ── -->
+  <div class="date-picker-panel d-none" id="returnDatePickerPanel">
+
+    <!-- Header -->
+    <div class="dp-header">
+      <span class="dp-title">Select Return Date</span>
+      <div class="dp-header-right">
+        <button class="dp-reset-btn" id="rdpReset">&#8635; Reset</button>
+        <button class="dp-close-btn" id="rdpClose">&#10005;</button>
+      </div>
+    </div>
+
+    <!-- Month nav + calendars -->
+    <div class="dp-body">
+      <button class="dp-nav-btn dp-prev" id="rdpPrev">&#8249;</button>
+
+      <div class="dp-calendars">
+
+        <!-- Left month -->
+        <div class="dp-month" id="rdpLeftMonth">
+          <p class="dp-month-name" id="rdpLeftLabel"></p>
+          <div class="dp-weekdays">
+            <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
+            <span>Thu</span><span>Fri</span><span>Sat</span>
+          </div>
+          <div class="dp-days" id="rdpLeftDays"></div>
+        </div>
+
+        <div class="dp-month-divider"></div>
+
+        <!-- Right month -->
+        <div class="dp-month" id="rdpRightMonth">
+          <p class="dp-month-name" id="rdpRightLabel"></p>
+          <div class="dp-weekdays">
+            <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
+            <span>Thu</span><span>Fri</span><span>Sat</span>
+          </div>
+          <div class="dp-days" id="rdpRightDays"></div>
+        </div>
+
+      </div>
+
+      <button class="dp-nav-btn dp-next" id="rdpNext">&#8250;</button>
+    </div>
+
+    <!-- Footer -->
+    <div class="dp-footer">
+      <div class="dp-return-info">
+        Return trip - the fare is for a round-trip covering
+        <button class="dp-counter-btn" id="rdpMinus">&#8722;</button>
+        <span class="dp-counter-val" id="rdpDaysVal">4</span>
+        <button class="dp-counter-btn" id="rdpPlus">&#43;</button>
+        days
+      </div>
+      <div class="dp-footer-btns">
+        <button class="dp-cancel-btn" id="rdpCancel">Cancel</button>
+        <button class="dp-confirm-btn" id="rdpConfirm">Confirm</button>
+      </div>
+    </div>
+
+  </div>
+  <!-- ── END RETURN DATE PICKER PANEL ── -->
+
+</div>
+                    <div class="booking-field-group border-end">
+                        <p class="field-small-label">Passenger(s)</p>
+                        <div class="custom-select-wrap">
+                            <select class="booking-select-inline">
+                                <option>Adult</option><option>Children</option><option>Infants</option>
+                            </select>
+                            <i class="bi bi-chevron-down select-arrow-inline"></i>
+                        </div>
+                    </div>
+                    <div class="booking-field-group border-end">
+                        <p class="field-small-label">Class</p>
+                        <div class="custom-select-wrap">
+                            <select class="booking-select-inline">
+                                <option>Economy</option><option>Premium Economy</option><option>Business</option><option>First</option>
+                            </select>
+                            <i class="bi bi-chevron-down select-arrow-inline"></i>
+                        </div>
+                    </div>
+                    <div class="booking-field-group border-end">
+                        <p class="field-small-label">Concession Type</p>
+                        <div class="custom-select-wrap">
+                            <select class="booking-select-inline">
+                                <option>None</option><option>Student</option><option>Senior Citizen</option><option>Armed Forces</option>
+                            </select>
+                            <i class="bi bi-chevron-down select-arrow-inline"></i>
+                        </div>
+                    </div>
+                    <div class="booking-field-group ps-3">
+                        <button class="btn-search-flight">Search</button>
+                    </div>
+                </div>
+                <div class="d-flex justify-content-end mt-3">
+                    <div class="upi-banner">
+                        <img src="../assets/upi-badge.avif" alt="UPI" height="25" width="55"> Pay via UPI &amp; save up to ₹2,000 | Use code UPIPROMO
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="content-manage">
+                <div class="d-flex align-items-center gap-3">
+                    <input type="text" class="manage-input" placeholder="Booking reference number (PNR)*">
+                    <input type="text" class="manage-input" placeholder="Last Name*">
+                    <button class="btn-submit">Submit</button>
+                </div>
+                <p class="manage-hint">e.g ABC123</p>
+            </div>
+
+            <div class="tab-content" id="content-checkin">
+                <div class="d-flex align-items-center gap-3">
+                    <input type="text" class="manage-input" placeholder="Booking Reference / Ticket Number*">
+                    <input type="text" class="manage-input" placeholder="Last Name*">
+                    <button class="btn-submit">Check-In</button>
+                </div>
+                <p class="manage-hint">e.g A1B2C3 / 0981234567890</p>
+            </div>
+
+            <div class="tab-content" id="content-status">
+                <div class="d-flex align-items-center gap-3">
+                    <input type="text" class="manage-input" placeholder="Flight Number*">
+                    <div class="custom-select-wrap" style="flex:1; position:relative;">
+                        <div class="date-dropdown-btn manage-input" id="dateDropdownBtn" style="cursor:pointer; display:flex; align-items:center; justify-content:space-between;">
+                            <span id="dateDropdownLabel">Select Date*</span>
+                            <i class="bi bi-chevron-down" id="dateChevron"></i>
+                        </div>
+                        <ul class="date-dropdown-list" id="dateDropdownList"></ul>
+                    </div>
+                    <button class="btn-submit">Show Flights</button>
+                </div>
+                <p class="manage-hint">e.g AI 985</p>
+            </div>
+
+            <div class="tab-content" id="content-ez">
+                <p>eZ Booking content coming soon...</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ── DEALS ── -->
+    <div class="deals-section">
+        <div class="d-flex align-items-start justify-content-between mb-3">
+            <div>
+                <h2 class="deals-heading">EXCLUSIVE DEALS</h2>
+                <p class="deals-subtext">Uncover a range of deals and discounts, curated to ensure you get unbeatable value every time you fly with us.</p>
+            </div>
+            <button class="view-all-btn">View All <span class="view-all-badge">20</span></button>
+        </div>
+        <div class="deals-carousel-wrapper">
+            <div class="deals-track" id="dealsTrack">
+                <div class="deal-card"><img src="../assets/cug-exclusivedeals.avif" alt="Deal 1"></div>
+                <div class="deal-card"><img src="../assets/amex-offer-tile-accelarated.avif" alt="Deal 2"></div>
+                <div class="deal-card"><img src="../assets/bovcad-exclusivedeals.avif" alt="Deal 3"></div>
+                <div class="deal-card"><img src="../assets/offer-tile-tata-neu-card.avif" alt="Deal 4"></div>
+                <div class="deal-card"><img src="../assets/exclusivedeals-upi-payments-offer.avif" alt="Deal 5"></div>
+            </div>
+        </div>
+        <div class="deals-dots" id="dealsDots">
+            <span class="deal-dot active"></span>
+            <span class="deal-dot"></span>
+        </div>
+    </div>
+
+    <!-- ── CARDS ── -->
+    <div class="cards-container">
+        <div class="card">
+            <img src="../assets/hotels-partners.svg" alt="Hotels" />
+            <a href="#">HOTELS</a>
+            <img src="../assets/external-link-2.svg" alt="open" class="arrow-icon" />
+        </div>
+        <div class="card">
+            <img src="../assets/car-booking-partners.svg" alt="Car Booking" />
+            <a href="#">CAR BOOKING</a>
+            <img src="../assets/chevron-right.svg" alt="arrow" class="arrow-icon" />
+        </div>
+        <div class="card">
+            <img src="../assets/insurance-partners.svg" alt="Insurance" />
+            <a href="#">INSURANCE</a>
+            <img src="../assets/chevron-right.svg" alt="arrow" class="arrow-icon" />
+        </div>
+        <div class="card">
+            <img src="../assets/giftcard-ancillary.svg" alt="Gift Card" />
+            <a href="#">GIFT CARD</a>
+            <img src="../assets/chevron-right.svg" alt="arrow" class="arrow-icon" />
+        </div>
+    </div>
+
+    <!-- ── HERO SLIDER ── -->
+    <div class="hero-slider" id="heroSlider">
+        <div class="hero-track" id="heroTrack">
+            <div class="hero-slide">
+                <img src="../assets/web-exc-deals-hp.avif" alt="Web and App Bookings" class="hero-img">
+                <div class="hero-overlay">
+                    <h1 class="hero-title">UP TO 25% OFF ON<br>WEB AND APP<br>BOOKINGS</h1>
+                    <p class="hero-sub">Limited Time offers!</p>
+                    <a href="#" class="hero-btn">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-slide">
+                <img src="../assets/1920x750-web-code-share-partners.avif" alt="1000+ Destinations" class="hero-img">
+                <div class="hero-overlay">
+                    <h1 class="hero-title">AIR INDIA EXPANDS<br>CONNECTIVITY TO<br>1000+ DESTINATIONS</h1>
+                    <p class="hero-sub">with 25 Codeshare Partners and 120+ Interline Partners</p>
+                    <a href="#" class="hero-btn">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-slide">
+                <img src="../assets/web-zip-ahead.avif" alt="ZipAhead" class="hero-img">
+                <div class="hero-overlay">
+                    <h1 class="hero-title">BEAT THE RUSH WITH<br>ZIPAHEAD</h1>
+                    <p class="hero-sub">Get Priority Check-in and baggage handling<br>Now available at 15 Domestic & 7 international airports</p>
+                    <a href="#" class="hero-btn">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-slide">
+                <img src="../assets/web-Student.avif" alt="APAAR ID" class="hero-img">
+                <div class="hero-overlay">
+                    <h1 class="hero-title">ENJOY ADDITIONAL<br>DISCOUNTS AND<br>SEAMLESS CHECK-IN</h1>
+                    <p class="hero-sub">Verify your student status online by validating your APAAR ID</p>
+                    <a href="#" class="hero-btn">Validate APAAR ID</a>
+                </div>
+            </div>
+            <div class="hero-slide">
+                <img src="../assets/web-pey.avif" alt="A Place In The Sky" class="hero-img">
+                <div class="hero-overlay">
+                    <h1 class="hero-title">A PLACE<br>IN THE SKY,<br>MADE FOR YOU.</h1>
+                    <a href="#" class="hero-btn">Know More</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-dots" id="heroDots">
+            <span class="hero-dot active"></span>
+            <span class="hero-dot"></span>
+            <span class="hero-dot"></span>
+            <span class="hero-dot"></span>
+            <span class="hero-dot"></span>
+        </div>
+        <div class="hero-controls">
+            <button class="hero-ctrl-btn" id="heroPrev">
+                <img src="../assets/swipe-left.svg" alt="Previous" class="hero-ctrl-img">
+            </button>
+            <button class="hero-ctrl-btn hero-ctrl-center" id="heroPlayPause">
+                <div class="hero-ring" id="heroRing"></div>
+                <img src="../assets/pause.svg" alt="Pause" id="heroPlayPauseIcon" class="hero-ctrl-img">
+            </button>
+            <button class="hero-ctrl-btn" id="heroNext">
+                <img src="../assets/swipe-right.svg" alt="Next" class="hero-ctrl-img">
+            </button>
+        </div>
+    </div>
+
+    <!-- ── POINTS MODAL ── -->
+    <div class="modal-overlay d-none" id="pointsModalOverlay"></div>
+    <div class="points-modal d-none" id="pointsModal">
+        <div class="points-modal-header">
+            <span>SIGN IN/SIGN UP</span>
+            <button class="points-modal-close" id="pointsModalClose"><i class="bi bi-x"></i></button>
+        </div>
+        <div class="points-modal-body">
+            <div class="points-modal-img">
+                <img src="../assets/cash-points.avif" alt="Cash + Points">
+            </div>
+            <div class="points-modal-content">
+                <h5>SIGN IN TO YOUR <br>MAHARAJA CLUB <br>ACCOUNT</h5>
+                <p>Use a combination of cash and points on your next booking and continue exploring the world. Sign in to your Maharaja Club account to discover exciting benefits.</p>
+                <div class="d-flex gap-2 mt-3">
+                    <button class="btn btn-outline-danger px-4">SIGN UP</button>
+                    <button class="btn text-white px-4" style="background-color:crimson">SIGN IN</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── NONSTOP FLIGHTS ── -->
+    <div class="nonstop-section">
+        <div class="nonstop-header">
+            <div>
+                <h2 class="nonstop-heading">BOOK NONSTOP DIRECT FLIGHTS</h2>
+                <p class="nonstop-subtext">Spend less time travelling and more time at your destination. Our nonstop network connects India to destinations across Asia, Australia, Europe, the Middle East, North America, and more.</p>
+            </div>
+            <button class="view-all-btn">View All</button>
+        </div>
+        <div class="nonstop-grid">
+            <div class="flight-card">
+                <img src="../assets/charminar.png" alt="Hyderabad">
+                <div class="card-text"><p class="card-city">Hyderabad</p><p class="card-airport">Rajiv Gandhi International Airport (HYD)</p></div>
+            </div>
+            <div class="flight-card">
+                <img src="../assets/india gate.png" alt="Delhi">
+                <div class="card-text"><p class="card-city">Delhi</p><p class="card-airport">Indira Gandhi International Airport (DEL)</p></div>
+            </div>
+            <div class="flight-card">
+                <img src="../assets/victoria memorial.png" alt="Kolkata">
+                <div class="card-text"><p class="card-city">Kolkata</p><p class="card-airport">Netaji Subhash Chandra Bose International Airport (CCU)</p></div>
+            </div>
+            <div class="flight-card">
+                <img src="../assets/shore temple.png" alt="Chennai">
+                <div class="card-text"><p class="card-city">Chennai</p><p class="card-airport">Chennai International Airport (MAA)</p></div>
+            </div>
+            <div class="flight-card">
+                <img src="../assets/princess bridge.png" alt="Melbourne">
+                <div class="card-text"><p class="card-city">Melbourne</p><p class="card-airport">Melbourne Airport (MEL)</p></div>
+            </div>
+            <div class="flight-card">
+                <img src="../assets/mount fuzi.png" alt="Tokyo">
+                <div class="card-text"><p class="card-city">Tokyo</p><p class="card-airport">Narita International Airport (NRT)</p></div>
+            </div>
+            <div class="flight-card">
+                <img src="../assets/eiffel tower.png" alt="Paris">
+                <div class="card-text"><p class="card-city">Paris</p><p class="card-airport">Paris Charles de Gaulle Airport (CDG)</p></div>
+            </div>
+            <div class="flight-card">
+                <img src="../assets/clock tower.png" alt="London">
+                <div class="card-text"><p class="card-city">London</p><p class="card-airport">London Heathrow Airport (LHR)</p></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── PLAN YOUR TRIP ── -->
+    <div class="full-1">
+        <div class="plan-section">
+            <div class="plan-header">
+                <h2 class="plan-heading">PLAN YOUR TRIP</h2>
+                <p class="plan-subtext">Ready, set, travel! You focus on the journey; we'll take care of the logistics.</p>
+            </div>
+            <div class="plan-grid">
+                <div class="plan-card">
+                    <img src="../assets/baggage.png" alt="Baggage Essentials">
+                    <div class="plan-overlay"></div>
+                    <div class="plan-card-body">
+                        <div class="plan-card-text">
+                            <p class="plan-card-title">BAGGAGE ESSENTIALS</p>
+                            <p class="plan-card-desc">Travel light or with more baggage than you can imagine. Baggage rules decoded.</p>
+                        </div>
+                        <button class="plan-card-btn">Know More</button>
+                    </div>
+                </div>
+                <div class="plan-card">
+                    <img src="../assets/star alliance.png" alt="Star Alliance">
+                    <div class="plan-overlay"></div>
+                    <div class="plan-card-body">
+                        <div class="plan-card-text">
+                            <p class="plan-card-title">STAR ALLIANCE</p>
+                            <p class="plan-card-desc">The world, effortlessly connected to all of Italy.</p>
+                        </div>
+                        <button class="plan-card-btn">Know More</button>
+                    </div>
+                </div>
+                <div class="plan-card">
+                    <img src="../assets/call.png" alt="Contact Us">
+                    <div class="plan-overlay"></div>
+                    <div class="plan-card-body">
+                        <div class="plan-card-text">
+                            <p class="plan-card-title">CONTACT US</p>
+                            <p class="plan-card-desc">Have a question about travelling with Air India? Our customer support is here to help.</p>
+                        </div>
+                        <button class="plan-card-btn">Know More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>  
+
+    <!-- ── MAHARAJA CLUB ── -->
+    <div class="full-2">
+        <div class="maharaja-section">
+            <div class="maharaja-left">
+                <img src="../assets/maharaja-logo-gold.svg" alt="Maharaja Club" class="maharaja-logo">
+                <div class="maharaja-title-row">
+                    <h2 class="maharaja-heading">YOUR MEMBER BENEFITS</h2>
+                    <button class="maharaja-join-btn">Join Now</button>
+                </div>
+                <p class="maharaja-subtext">
+                    Join Maharaja Club, Air India's Frequent Flyer programme and unlock a world of rewards.<br>
+                    Enjoy 1000 bonus Maharaja Points on your first flight after enrolment.
+                </p>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <img src="../assets/accelerate-earnings.svg" alt="Accelerated Earnings" class="benefit-icon">
+                        <div class="benefit-content">
+                            <p class="benefit-title">ACCELERATED EARNINGS</p>
+                            <p class="benefit-desc">Earn Maharaja Points on flights with Air India and 24 Star Alliance partners, and on spends across our expanding network of partners.</p>
+                            <a href="#" class="benefit-link">Know More &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="benefit-card">
+                        <img src="../assets/easy-redemption.svg" alt="Effortless Redemptions" class="benefit-icon">
+                        <div class="benefit-content">
+                            <p class="benefit-title">EFFORTLESS REDEMPTIONS</p>
+                            <p class="benefit-desc">Redeem Maharaja Points for Award Flights and Cabin Upgrades across Air India and 24 Star Alliance partners.</p>
+                            <a href="#" class="benefit-link">Redeem Now &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="benefit-card">
+                        <img src="../assets/tier-benefits.svg" alt="Tier Benefits" class="benefit-icon">
+                        <div class="benefit-content">
+                            <p class="benefit-title">TIER BENEFITS</p>
+                            <p class="benefit-desc">Climb through Maharaja Club tiers and unlock benefits such as lounge access, priority services, extra baggage allowance and more.</p>
+                            <a href="#" class="benefit-link">Explore Benefits &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="benefit-card">
+                        <img src="../assets/ex-member-fare.svg" alt="Exclusive Member-Only Fares" class="benefit-icon">
+                        <div class="benefit-content">
+                            <p class="benefit-title">EXCLUSIVE MEMBER-ONLY FARES</p>
+                            <p class="benefit-desc">Save up to 15% on fares and 50% on convenience fee when you log in and book directly with us.</p>
+                            <a href="#" class="benefit-link">Book Now &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="maharaja-right">
+                <div class="maharaja-banner">
+                    <img src="../assets/0a9e6553-c49c-4a1b-8b59-f3408eeb53c6.png" alt="Maharaja Club Points Fest" class="maharaja-banner-img">
+                </div>
+            </div>
+        </div>
+    </div>  
+
+    <!-- ── EXPERIENCE SECTION ── -->
+     <div class="full-3">
+        <div class="experience-section">
+            <div class="experience-col-left">
+                <div class="exp-card exp-card-small">
+                    <img src="../assets/1679705a-8145-48c1-9f58-77201478ea4c.png" alt="ZipAhead">
+                    <div class="exp-overlay"></div>
+                    <div class="exp-card-body">
+                        <div class="exp-card-text">
+                            <p class="exp-card-subtitle">TRAVEL SMARTER</p>
+                            <p class="exp-card-title">ZIPAHEAD</p>
+                        </div>
+                        <button class="exp-card-btn">Explore</button>
+                    </div>
+                </div>
+                <div class="exp-card exp-card-small">
+                    <img src="../assets/8f357551-6d2b-49ec-b159-18e2616bf034.png" alt="Premium Economy">
+                    <div class="exp-overlay"></div>
+                    <div class="exp-card-body">
+                        <div class="exp-card-text">
+                            <p class="exp-card-subtitle">COMFORT IN THE SKIES</p>
+                            <p class="exp-card-title">PREMIUM<br>ECONOMY</p>
+                        </div>
+                        <button class="exp-card-btn">Explore</button>
+                    </div>
+                </div>
+            </div>
+            <div class="exp-card exp-card-tall">
+                <img src="../assets/ca65a777-2da1-40b1-8e7c-79fe81da05f4.png" alt="A350">
+                <div class="exp-overlay"></div>
+                <div class="exp-card-body">
+                    <div class="exp-card-text">
+                        <p class="exp-card-subtitle">GLOBAL TRAVEL, REIMAGINED</p>
+                        <p class="exp-card-title">A350</p>
+                        <p class="exp-card-desc">Step into a new age of premium air travel aboard the Air India A350.</p>
+                    </div>
+                    <button class="exp-card-btn">Explore</button>
+                </div>
+            </div>
+            <div class="exp-card exp-card-tall">
+                <img src="../assets/8578af30-ed7f-4428-8810-112895b30413.png" alt="Air India E-Store">
+                <div class="exp-overlay"></div>
+                <div class="exp-card-body">
+                    <div class="exp-card-text">
+                        <p class="exp-card-subtitle">SHOP ON THE GO</p>
+                        <p class="exp-card-title">AIR INDIA<br>E-STORE</p>
+                    </div>
+                    <button class="exp-card-btn">Explore</button>
+                </div>
+            </div>
+        </div>
+    </div>  
+
+    
+
+<!-- ── DIGITAL TRAVEL BUDDY ── -->
+    <div class="travel-buddy-section">
+        <div class="travel-buddy-grid">
+
+            <!-- LEFT COLUMN -->
+            <div class="tb-left-col">
+
+                <!-- Baggage Tracking Card -->
+                <div class="tb-card tb-baggage-card">
+                    <img src="../assets/Check in Baggage.svg" alt="Smart Baggage Tracking" class="tb-baggage-icon">
+                    <h3 class="tb-baggage-title">Smart Baggage<br>Tracking</h3>
+                    <p class="tb-baggage-desc">Get real-time baggage updates directly on the Air India app.</p>
+                </div>
+
+                <!-- Rating Card -->
+                <div class="tb-card tb-rating-card">
+                    <img src="../assets/app-icon.avif" alt="Air India App" class="tb-app-icon">
+                    <img src="../assets/stars.avif" alt="5 Stars" class="tb-stars-img">
+                    <p class="tb-rating-number">4.8</p>
+                    <p class="tb-rating-label">Appstore Ratings</p>
+                </div>
+
+            </div>
+
+            <!-- CENTRE HERO -->
+            <div class="tb-hero-center">
+                <img src="../assets/ai-logo-8.png" alt="Air India" class="tb-ai-logo">
+                <h1 class="tb-hero-title">Your Digital<br>Travel Buddy</h1>
+                <img src="../assets/iosapp.avif" alt="Air India App Screenshots" class="tb-phones-img">
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="tb-right-col">
+
+                <!-- AEYE Vision Card -->
+                <div class="tb-card tb-aeye-card">
+                    <img src="../assets/a-eye-logo.avif" alt="AEYE Vision by Air India" class="tb-aeye-logo">
+                    <p class="tb-aeye-desc">With AEYE Vision, you can just scan a QR code or barcode to track your bags, manage trips, and stay updated on flight status, all in one convenient platform.</p>
+                    <a href="#" class="tb-aeye-link">Explore features</a>
+                </div>
+
+                <!-- Download Card -->
+                <div class="tb-card tb-download-card">
+                    <p class="tb-download-label">Download App</p>
+                    <h2 class="tb-download-title">Discover<br>A New World</h2>
+                    <p class="tb-download-desc">This app lets you take charge of your journey and manage your booking from anywhere, anytime.</p>
+                    <img src="../assets/app-store-redirect.avif"    alt="Scan to Download" class="tb-qr-img">
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <!-- ── END DIGITAL TRAVEL BUDDY ── -->
+
+
+
+<div class="award">
+
+  <!-- ── AWARDS ── -->
+    <div class="awards-section">
+        <h2 class="awards-heading">AWARDS</h2>
+        <div class="awards-grid">
+
+            <!-- Award 1 -->
+            <div class="award-item">
+                <img src="../assets/Apex Awards.svg" alt="Apex Award" class="award-img">
+                <p class="award-name">Apex Award</p>
+            </div>
+
+            <!-- Award 2 -->
+            <div class="award-item">
+                <img src="../assets/award2.svg" alt="Apex Award" class="award-img">
+                <p class="award-name">Apex Award</p>
+            </div>
+
+            <!-- Award 3 -->
+            <div class="award-item">
+                <img src="../assets/award3.svg" alt="Freddie Award" class="award-img">
+                <p class="award-name">Freddie Award</p>
+            </div>
+
+            <!-- Award 4 -->
+            <div class="award-item">
+                <img src="../assets/adobe-award.svg" alt="Adobe Award" class="award-img">
+                <p class="award-name">Adobe Award</p>
+            </div>
+
+        </div>
+    </div>
+    <!-- ── END AWARDS ── -->
+</div>
+
+
+
+
+
+
+
+    <footer class="footer-section">
+        <div class="footer-inner">
+
+            
+            <div class="footer-nav-row">
+
+               
+                <div class="footer-col">
+                    <h6 class="footer-col-heading">About Us</h6>
+                    <ul class="footer-link-list">
+                        <li><a href="#" class="footer-link">About Air India</a></li>
+                        <li><a href="#" class="footer-link">Newsroom</a></li>
+                        <li><a href="#" class="footer-link">Corporate Information</a></li>
+                        <li><a href="#" class="footer-link">Safety</a></li>
+                        <li><a href="#" class="footer-link">Tenders</a></li>
+                        <li><a href="#" class="footer-link">Careers</a></li>
+                    </ul>
+                </div>
+
+                
+                <div class="footer-col">
+                    <h6 class="footer-col-heading">Book &amp; Manage</h6>
+                    <ul class="footer-link-list">
+                        <li><a href="#" class="footer-link">Search Flights</a></li>
+                        <li><a href="#" class="footer-link">Manage Booking</a></li>
+                        <li><a href="#" class="footer-link">Flight Schedule</a></li>
+                        <li><a href="#" class="footer-link">Cargo</a></li>
+                    </ul>
+                </div>
+
+                
+                <div class="footer-col">
+                    <h6 class="footer-col-heading">Where We Fly</h6>
+                    <ul class="footer-link-list">
+                        <li><a href="#" class="footer-link">Route Map</a></li>
+                        <li><a href="#" class="footer-link">Non-stop Flights</a></li>
+                        <li><a href="#" class="footer-link">Alliances and Partnerships</a></li>
+                        <li><a href="#" class="footer-link">Popular Flights</a></li>
+                    </ul>
+                </div>
+
+                
+                <div class="footer-col">
+                    <h6 class="footer-col-heading">Prepare to Travel</h6>
+                    <ul class="footer-link-list">
+                        <li><a href="#" class="footer-link">Baggage Guidelines</a></li>
+                        <li><a href="#" class="footer-link">Airport Information</a></li>
+                        <li><a href="#" class="footer-link">First-time Travellers and Children</a></li>
+                        <li><a href="#" class="footer-link">Visas, Documents and Travel Tips</a></li>
+                        <li><a href="#" class="footer-link">Health and Medical Assistance</a></li>
+                        <li><a href="#" class="footer-link">Travelling with Pets</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-divider"></div>
+
+           
+            <div class="footer-nav-row">
+
+             
+                <div class="footer-col">
+                    <h6 class="footer-col-heading">Air India Experience</h6>
+                    <ul class="footer-link-list">
+                        <li><a href="#" class="footer-link">At The Airport</a></li>
+                        <li><a href="#" class="footer-link">In The Air</a></li>
+                        <li><a href="#" class="footer-link">Transforming Experiences</a></li>
+                        <li><a href="#" class="footer-link">Our Fleet</a></li>
+                    </ul>
+                </div>
+
+               
+                <div class="footer-col">
+                    <h6 class="footer-col-heading">Maharaja Club</h6>
+                    <ul class="footer-link-list">
+                        <li><a href="#" class="footer-link">About Maharaja Club</a></li>
+                        <li><a href="#" class="footer-link">Points Calculator</a></li>
+                        <li><a href="#" class="footer-link">Earn Points</a></li>
+                        <li><a href="#" class="footer-link">Redeem Points</a></li>
+                        <li><a href="#" class="footer-link">Maharaja Club FAQs</a></li>
+                    </ul>
+                </div>
+
+                
+                <div class="footer-col">
+                    <h6 class="footer-col-heading">Support</h6>
+                    <ul class="footer-link-list">
+                        <li><a href="#" class="footer-link">Contact</a></li>
+                        <li><a href="#" class="footer-link">Frequently Asked Questions</a></li>
+                        <li><a href="#" class="footer-link">Grievance Resolution</a></li>
+                        <li><a href="#" class="footer-link">EU/UK Flight Delay Claim</a></li>
+                        <li><a href="#" class="footer-link">Supplier Corner</a></li>
+                    </ul>
+                </div>
+
+               
+                <div class="footer-col">
+                    <h6 class="footer-col-heading">Air India App</h6>
+                    <p class="footer-app-desc">Download The App To Book And Manage Your Flights On The Go. <a href="#" class="footer-learn-more">Learn More</a></p>
+                   
+                    <img src="../assets/app-store-redirect.avif" alt="Scan to Download Air India App" class="footer-qr">
+                </div>
+
+            </div>
+
+            <div class="footer-divider"></div>
+
+           <div class="footer-legal-row">
+
+                <div class="footer-legal-links">
+                    <div class="footer-legal-col">
+                        <a href="#" class="footer-legal-link">Sitemap</a>
+                        <a href="#" class="footer-legal-link">Terms &amp; Conditions</a>
+                        <a href="#" class="footer-legal-link">Privacy Notice</a>
+                        <a href="#" class="footer-legal-link">Accessibility Plan and Feedback Process</a>
+                    </div>
+                    <div class="footer-legal-col">
+                        <a href="#" class="footer-legal-link">Cookie Policy</a>
+                        <a href="#" class="footer-legal-link">Cookie Settings</a>
+                        <a href="#" class="footer-legal-link">Conditions of Carriage</a>
+                        <a href="#" class="footer-legal-link">Domestic Fares</a>
+                    </div>
+                    <div class="footer-legal-col">
+                        <a href="#" class="footer-legal-link">Travel Agents</a>
+                        <a href="#" class="footer-legal-link">GST</a>
+                        <a href="#" class="footer-legal-link">Passenger Rights</a>
+                        <a href="#" class="footer-legal-link">Disruption Statement</a>
+                    </div>
+                </div>
+
+                <div class="footer-social">
+                    <span class="footer-social-label">Follow Us On</span>
+                    <div class="footer-social-icons">
+                        <a href="#" class="footer-social-link"><img src="../assets/linkedin_footer_icon.avif" alt="LinkedIn" class="footer-social-img"></a>
+                        <a href="#" class="footer-social-link"><img src="../assets/youtube_footer_icon.avif" alt="YouTube" class="footer-social-img"></a>
+                        <a href="#" class="footer-social-link"><img src="../assets/twitter_footer_icon.avif" alt="X" class="footer-social-img"></a>
+                        <a href="#" class="footer-social-link"><img src="../assets/instagram_footer_icon.avif" alt="Instagram" class="footer-social-img"></a>
+                        <a href="#" class="footer-social-link"><img src="../assets/facebook_footer_icon.avif" alt="Facebook" class="footer-social-img"></a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="footer-divider"></div>
+
+          
+            <div class="footer-brand-row">
+                <div class="footer-brand-left">
+                    
+                    <img src="../assets/Tata_logo.svg" alt="Tata" class="footer-tata-logo">
+                </div>
+                <div class="footer-brand-right">
+                    
+                    <img src="../assets/AI_Logo_Red_New.svg" alt="Air India" class="footer-ai-logo">
+                    <span class="footer-brand-divider">|</span>
+                    
+                    <img src="../assets/star-alliance-logo.svg" alt="Star Alliance" class="footer-star-logo">
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <!-- ROW 5: Copyright -->
+            <div class="footer-copyright">
+                <p>Copyright &copy; 2026 Air India Ltd.</p>
+                <p>All rights reserved. Use of this website indicates your compliance with our <a href="#" class="footer-learn-more">Privacy Notice</a>, <a href="#" class="footer-learn-more">Conditions of Carriage</a>, <a href="#" class="footer-learn-more">Terms and Conditions</a>.</p>
+            </div>
+
+        </div>
+    </footer>
+    <!-- ── END FOOTER ── -->
+
+
+
+
+
+
+
+
+</div> 
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../script/air.js"></script>
+</body>
+</html>
